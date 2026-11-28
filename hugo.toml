@@ -11,6 +11,9 @@ enableRobotsTXT = true
 [module]
   [[module.imports]]
     path = "github.com/willfaught/paige"
+    [[module.imports.mounts]]
+      source = "layouts/_partials"
+      target = "layouts/partials"
 
 [markup.highlight]
   noclasses = false
