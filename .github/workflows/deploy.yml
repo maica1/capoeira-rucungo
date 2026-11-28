@@ -25,8 +25,8 @@ jobs:
         with:
           hugo-version: '0.170.1'
           extended: true
-      - name: Download PaperMod
-        run: hugo mod get github.com/adityatelange/hugo-PaperMod@v8.0
+      - name: Download pinned PaperMod
+        run: hugo mod get github.com/adityatelange/hugo-PaperMod@v0.0.0-20261025062351-118119693d8b
       - name: Vendor Hugo modules
         run: hugo mod vendor
       - uses: actions/configure-pages@v5
