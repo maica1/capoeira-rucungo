@@ -32,10 +32,15 @@ jobs:
       - name: Expose Paige partials to Hugo
         shell: bash
         run: |
-          PAIGE_DIR="$(go list -m -f '{{.Dir}}' github.com/willfaught/paige)"
-          test -d "$PAIGE_DIR/layouts/_partials/paige"
+          PAIGE_PARTIALS="$(find "$(go env GOMODCACHE)/github.com/willfaught" -type d -path '*/layouts/_partials/paige' -print -quit)"
+          if [ -z "$PAIGE_PARTIALS" ]; then
+            echo "Paige partial directory not found in Go module cache"
+            find "$(go env GOMODCACHE)/github.com/willfaught" -maxdepth 5 -type d -print || true
+            exit 1
+          fi
           mkdir -p layouts/partials/paige
-          cp -R "$PAIGE_DIR/layouts/_partials/paige/." layouts/partials/paige/
+          cp -R "$PAIGE_PARTIALS/." layouts/partials/paige/
+          test -s layouts/partials/paige/tag-html-begin.html
       - uses: actions/configure-pages@v5
         with:
           enablement: true
