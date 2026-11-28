@@ -29,11 +29,20 @@ jobs:
         run: npm install --global sass
       - name: Download Hugo modules
         run: hugo mod get github.com/willfaught/paige@latest
+      - name: Expose Paige partials to Hugo
+        shell: bash
+        run: |
+          PAIGE_DIR="$(go list -m -f '{{.Dir}}' github.com/willfaught/paige)"
+          test -d "$PAIGE_DIR/layouts/_partials/paige"
+          mkdir -p layouts/partials/paige
+          cp -R "$PAIGE_DIR/layouts/_partials/paige/." layouts/partials/paige/
       - uses: actions/configure-pages@v5
         with:
           enablement: true
       - name: Build
         run: hugo --minify
+      - name: Verify homepage output
+        run: test -s public/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./public
