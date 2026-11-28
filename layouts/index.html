@@ -1,0 +1,16 @@
+{{ define "main" }}
+<section class="hero"><div class="hero-texture"></div><div class="hero-copy">
+<p class="eyebrow"><span></span> CAPOEIRA · CULTURA · COMUNIDADE</p>
+<h1>A RODA<br>É <em>NOSSO</em><br>LUGAR.</h1>
+<p class="hero-lead">Tradição que atravessa gerações. Movimento que conecta pessoas. A força da capoeira vive em cada jogo, toque e cantiga.</p>
+<div class="hero-actions"><a class="button button-primary" href="{{ "sobre/" | relURL }}">Conheça o Rucungo <span>↗</span></a><a class="text-link" href="{{ "historia/" | relURL }}">Nossa história <span>→</span></a></div>
+</div><div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="figure figure-one"><i></i><b></b><span></span></div><div class="figure figure-two"><i></i><b></b><span></span></div><div class="art-caption">GINGA · RESPEITO · AXÉ</div></div><div class="hero-bottom"><span>SC · BRASIL</span><span>01 / 04</span></div></section>
+<section class="manifesto section-wrap"><div class="section-kicker">01 — NOSSA ESSÊNCIA</div><div class="manifesto-body"><h2>MAIS QUE UM JOGO.<br><span>UMA CULTURA VIVA.</span></h2><p>A capoeira é expressão de resistência, ancestralidade e liberdade. No Rucungo, o aprendizado acontece no corpo, na música e na troca entre pessoas — respeitando as raízes e mantendo a roda em movimento.</p></div></section>
+<section class="pillars">
+<article class="pillar"><span>01</span><div class="pillar-icon">◉</div><h3>MOVIMENTO</h3><p>Ginga, jogo e expressão corporal em constante diálogo.</p></article>
+<article class="pillar"><span>02</span><div class="pillar-icon">♫</div><h3>MUSICALIDADE</h3><p>O toque dos instrumentos e a força do canto conduzem a roda.</p></article>
+<article class="pillar"><span>03</span><div class="pillar-icon">◎</div><h3>ANCESTRALIDADE</h3><p>Fundamentos, memória e respeito a quem veio antes.</p></article>
+<article class="pillar"><span>04</span><div class="pillar-icon">✳</div><h3>COMUNIDADE</h3><p>Um espaço de encontro, aprendizado e construção coletiva.</p></article></section>
+<section class="story-band"><div class="story-mark">R</div><div class="story-content"><div class="section-kicker">02 — DE ONDE VIEMOS</div><h2>RAIZ FORTE.<br><em>CAMINHO ABERTO.</em></h2><p>Uma caminhada feita de mestres, professores, alunos, rodas e encontros. Conheça as referências e os capítulos que constroem a história do Rucungo.</p><a class="button button-light" href="{{ "historia/" | relURL }}">Explorar nossa história <span>↗</span></a></div></section>
+<section class="closing-cta section-wrap"><div class="section-kicker">03 — CHEGUE JUNTO</div><div><h2>TODA RODA<br>COMEÇA COM<br><em>UM PASSO.</em></h2><p>Acompanhe nossas atividades e conheça de perto o trabalho do Rucungo.</p><a class="button button-primary" href="{{ .Site.Params.instagram }}" target="_blank" rel="noopener">Siga o Rucungo <span>↗</span></a></div></section>
+{{ end }}
