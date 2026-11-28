@@ -26,7 +26,12 @@ jobs:
           hugo-version: '0.170.1'
           extended: true
       - name: Install Dart Sass
-        run: npm install --global sass
+        run: |
+          curl -fsSL https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-x64.tar.gz -o /tmp/dart-sass.tar.gz
+          sudo mkdir -p /opt/dart-sass
+          sudo tar -xzf /tmp/dart-sass.tar.gz --strip-components=1 -C /opt/dart-sass
+          sudo ln -sf /opt/dart-sass/sass /usr/local/bin/sass
+          sass --version
       - name: Download Hugo modules
         run: hugo mod get github.com/willfaught/paige@v0.123.0
       - name: Vendor Hugo modules
