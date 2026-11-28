@@ -1,54 +1,57 @@
 baseURL = "https://maica1.github.io/capoeira-rucungo/"
 locale = "pt-br"
 title = "Capoeira Rucungo Oficial"
+theme = "PaperMod"
 enableRobotsTXT = true
 
 [params]
   description = "Capoeira Rucungo — tradição, movimento, musicalidade e comunidade."
-  instagram = "https://www.instagram.com/capoeira_rucungo_oficial/"
-  wordpress = "https://capoeirarucungo.wordpress.com/"
+  defaultTheme = "dark"
+  disableThemeToggle = false
+  ShowReadingTime = false
+  ShowShareButtons = false
+  ShowPostNavLinks = false
+  ShowBreadCrumbs = false
+  ShowCodeCopyButtons = true
+  ShowWordCount = false
+  ShowToc = false
+  env = "production"
 
-[module]
-  [[module.imports]]
-    path = "github.com/willfaught/paige"
+[params.homeInfoParams]
+  Title = "Tradição, movimento e comunidade."
+  Content = "O Centro Cultural Capoeira Rucungo promove a capoeira como cultura, expressão, musicalidade e espaço de convivência. Conheça nossa história, nossas atividades e faça parte da roda."
 
-[markup.highlight]
-  noclasses = false
-  style = "github"
+[[params.homeInfoParams.buttons]]
+  name = "Conheça o grupo"
+  url = "/sobre/"
 
-[params.paige.site]
-  color = "#c84b2c"
-  disable_menu = false
-  disable_breadcrumbs = true
-  color_scheme = "dark"
-  description = "Tradição, movimento, musicalidade e comunidade."
-  disable_credit = false
-  disable_date = true
-  disable_license = true
+[[params.homeInfoParams.buttons]]
+  name = "Nossa história"
+  url = "/historia/"
 
-[params.paige.pages]
-  disable_keywords = true
-  disable_next = true
-  disable_prev = true
-  disable_series = true
-  disable_authors = true
-  disable_date = true
-  disable_reading_time = true
-  disable_word_count = true
-  disable_toc = true
+[[params.socialIcons]]
+  name = "instagram"
+  url = "https://www.instagram.com/capoeira_rucungo_oficial/"
+
+[[params.socialIcons]]
+  name = "link"
+  url = "https://capoeirarucungo.wordpress.com/"
 
 [[menu.main]]
   name = "Início"
   url = "/"
   weight = 1
+
 [[menu.main]]
   name = "História"
   url = "/historia/"
   weight = 2
+
 [[menu.main]]
   name = "Sobre"
   url = "/sobre/"
   weight = 3
+
 [[menu.main]]
   name = "Galeria"
   url = "/galeria/"
