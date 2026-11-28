@@ -1,7 +1,6 @@
 baseURL = "https://maica1.github.io/capoeira-rucungo/"
 locale = "pt-br"
 title = "Capoeira Rucungo Oficial"
-theme = ["PaperMod"]
 enableRobotsTXT = true
 
 [module]
