@@ -1,0 +1,43 @@
+/* Capoeira Rucungo palette for Hugo PaperMod */
+:root {
+  --theme: #f1eddf;
+  --entry: #e8e2d2;
+  --primary: #171713;
+  --secondary: #625f53;
+  --tertiary: #c8c1ae;
+  --content: #292820;
+  --code-block-bg: #24231d;
+  --code-bg: #e4dece;
+  --border: #d5cdbb;
+}
+
+.dark {
+  --theme: #171713;
+  --entry: #24231d;
+  --primary: #f1eddf;
+  --secondary: #aaa695;
+  --tertiary: #555346;
+  --content: #d5cebd;
+  --code-block-bg: #24231d;
+  --code-bg: #292820;
+  --border: #3b392f;
+}
+
+a:hover {
+  color: #c84b2c;
+}
+
+.button,
+.post-entry:hover {
+  border-color: #c84b2c;
+}
+
+.home-info .entry-content {
+  max-width: 760px;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.home-info .entry-footer {
+  margin-top: 1.5rem;
+}
