@@ -1,0 +1,27 @@
+baseURL = "https://maica1.github.io/capoeira-rucungo/"
+languageCode = "pt-br"
+title = "Capoeira Rucungo Oficial"
+enableRobotsTXT = true
+
+[params]
+  description = "Capoeira Rucungo — tradição, movimento, musicalidade e comunidade."
+  subtitle = "Capoeira é cultura viva."
+  instagram = "https://www.instagram.com/capoeira_rucungo_oficial/"
+  wordpress = "https://capoeirarucungo.wordpress.com/"
+
+[[menu.main]]
+  name = "Início"
+  url = "/"
+  weight = 1
+[[menu.main]]
+  name = "História"
+  url = "/historia/"
+  weight = 2
+[[menu.main]]
+  name = "Sobre"
+  url = "/sobre/"
+  weight = 3
+[[menu.main]]
+  name = "Galeria"
+  url = "/galeria/"
+  weight = 4
