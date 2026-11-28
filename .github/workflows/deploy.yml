@@ -29,13 +29,15 @@ jobs:
         run: npm install --global sass
       - name: Download Hugo modules
         run: hugo mod get github.com/willfaught/paige@latest
+      - name: Vendor Hugo modules
+        run: hugo mod vendor
       - name: Expose Paige partials to Hugo
         shell: bash
         run: |
-          PAIGE_PARTIALS="$(find "$(go env GOMODCACHE)/github.com/willfaught" -type d -path '*/layouts/_partials/paige' -print -quit)"
-          if [ -z "$PAIGE_PARTIALS" ]; then
-            echo "Paige partial directory not found in Go module cache"
-            find "$(go env GOMODCACHE)/github.com/willfaught" -maxdepth 5 -type d -print || true
+          PAIGE_PARTIALS="_vendor/github.com/willfaught/paige/layouts/_partials/paige"
+          if [ ! -d "$PAIGE_PARTIALS" ]; then
+            echo "Expected Paige partials at $PAIGE_PARTIALS"
+            find _vendor -maxdepth 7 -type d -print || true
             exit 1
           fi
           mkdir -p layouts/partials/paige
