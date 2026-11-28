@@ -18,6 +18,8 @@ enableRobotsTXT = true
 
 [params.paige.site]
   color = "#c84b2c"
+  disable_menu = false
+  disable_breadcrumbs = true
   color_scheme = "dark"
   description = "Tradição, movimento, musicalidade e comunidade."
   disable_credit = false
@@ -25,6 +27,13 @@ enableRobotsTXT = true
   disable_license = true
 
 [params.paige.pages]
+  disable_collections = true
+  disable_pages = true
+  disable_sections = true
+  disable_keywords = true
+  disable_next = true
+  disable_prev = true
+  disable_series = true
   disable_authors = true
   disable_date = true
   disable_reading_time = true
