@@ -1,8 +1,12 @@
 baseURL = "https://maica1.github.io/capoeira-rucungo/"
 locale = "pt-br"
 title = "Capoeira Rucungo Oficial"
-theme = "PaperMod"
+theme = ["PaperMod"]
 enableRobotsTXT = true
+
+[module]
+  [[module.imports]]
+    path = "github.com/adityatelange/hugo-PaperMod"
 
 [params]
   description = "Capoeira Rucungo — tradição, movimento, musicalidade e comunidade."
