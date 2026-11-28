@@ -1,4 +1,0 @@
-<header class="site-header">
-<a class="brand" href="{{ .Site.Home.RelPermalink }}"><span class="brand-mark">R</span><span class="brand-name">CAPOEIRA <b>RUCUNGO</b></span></a>
-<nav class="main-nav" aria-label="Navegação principal">{{ range .Site.Menus.main }}<a href="{{ .URL | relURL }}" {{ if $.IsMenuCurrent "main" . }}aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}<a class="nav-cta" href="{{ .Site.Params.instagram }}" target="_blank" rel="noopener">Instagram <span>↗</span></a></nav>
-</header>
